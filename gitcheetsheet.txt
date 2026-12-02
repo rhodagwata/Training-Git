@@ -1,0 +1,82 @@
+1). cd: change directory(moves from one directory to the other) e.g cd Desktop (will take you to the Desktop directory
+
+2). mkdir: Creates a new directory e.g mkdir git-lessons (will create a new directory called git-lessons)
+
+3). touch: Creates new files e.g touch gitCheetSheet.txt will create a new sheet called gitCheetSheet.txt
+
+4). .: the dot means the current folder
+
+5). git init: initialize(start working in this folder)
+
+6). ls (lists files in the folder you are in )
+
+7. ls -la (lists all files including hidden ones)
+
+8.). Git commit (saving the file)
+
+
+We have a Remote repository (in github or gitlab)
+and a Local Repository(in your machine)
+
+
+9). if you have files in github/lab and want to move them to your local machine you 
+a) cd the directory you want it to be at
+b) git init 
+c) then git clone https...
+d) verify with ls 
+
+
+10). git status checks for the current state of the working repository (the files that have been modified)
+
+STAGING
+
+11). git add:adds changes to staging area
+12). git add -A/ git add --all (astages changes across the entire projects)
+
+13). git reset:resets everything to the way it was before
+14).git add . (stages changes within the directory you're in only)
+15) git add * (stages all visible changes apart from deleted files)
+16). git add *.txt (stages all txt files)
+
+
+SAVING CHANGES FROM STAGING AREA TO LOCAL REPOSITORY
+17). git commit (confirming and saving our changes permanently
+e.g git commit -m "I have made changes to the source file"
+
+18). git config --global user.email "ragwata@gmail"
+19). git config --global user.name "ragwata"
+
+20). git rm: removes files and commits
+
+21). git reset ( brings back actual changes and not actual files)
+22) git reset --hard(brings back even deleted files)
+23) git rm -f : removes even uncommited files
+24)git rm --cached: removes changes from staging area but not working /local directory
+
+VIEWING COMMITS
+25).git log:shows the commits
+26).git log --oneline :gives you a summary of the logs
+
+BRANCHING
+27). git branch:shows the branches available
+28). git branch branch name(creates a new branch) e.g git branch development creates a branch called development
+29) git checkout(moves you to the new branch) e.g git checkout development
+30). git merge (merges changes in the two branches)
+31). git checkout commit_1 (switches you to a particular commit
+32). git diff commit_1 commit_2 : checks for changes between two commit ids
+
+PUSH
+33). git push: sends changes made in local repository to the remote repository
+
+FETCH
+34). git fetch : changes in remote repository are downloaded to local repository but wont appear in your working repository yet
+35).git pull: makes those changes to appear in the local repository
+git pull (fetch + merge)
+
+
+36) git push origin main (origin means remote repository, main is the branch)
+
+37).git restore restore changes to initial state or last commit, it undos local uncommitted changes
+38) git restore . (restores every file to its last commit state)
+
+39).git stash:temporarily sets aside your unfinished work switc to another branch to do s.omething
